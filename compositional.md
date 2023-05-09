@@ -1,0 +1,7 @@
+* [composite](./composite)
+* [adapter](./adapter)
+* [bridge](./bridge)
+* [chain of responsibility](./chainOfResponsibility)
+* [multiton](./multiton)
+* [prototype](./prototype)
+* [builder](./builder)

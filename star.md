@@ -1,0 +1,1 @@
+all are connected to a central device.
