@@ -10,7 +10,7 @@
 
 ## My Ruby Patterns
 * [Coding Patterns](./codingPatterns1)
-* Design Patterns](./designPatterns1)
+* [Design Patterns](./designPatterns1)
 
 
 
