@@ -8,6 +8,10 @@
 * [collection protocols](./collectionProtocols)
 * [Unix Command Line Patterns](./unixCommands) <br>
 
+## My Ruby Patterns
+* [Coding Patterns](./codingPatterns1)
+* Design Patterns](./designPatterns1)
+
 
 
 
