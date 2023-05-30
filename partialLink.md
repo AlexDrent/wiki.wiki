@@ -1,0 +1,3 @@
+** Forces: we need to have the same element on multiple pages without copy and pasting.
+
+** Solutions: You'll use a partial to insert the element. A partial is easily identified by the `_name.html.erb` format. all you'll need to do is go to your application page and add where you want the element to appear `<%= render 'home/name' %>` to the code. Note the folder and file name will change depending on your app. also note that we didn't need to refer to the whole name just the name after the `_` since ruby is smart enough to know a file named with an _ is a partial. 
