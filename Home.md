@@ -2,7 +2,9 @@
 
 ## General Coding stuff
 * [modulus](./modulus)
-
+* [for loops](./for)
+* [while loops](./while)
+* [indexing](./indexing)
 
 ## Ruby on rails
 * [Coding Patterns](./codingPatterns)
