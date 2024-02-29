@@ -1,5 +1,9 @@
 # My Pattern Wiki
 
+## General Coding stuff
+* [modulus](./modulus)
+
+
 ## Ruby on rails
 * [Coding Patterns](./codingPatterns)
 * [Design Patterns](./designPatterns)
