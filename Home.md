@@ -1,16 +1,10 @@
 # My Pattern Wiki
 
-## General Coding stuff
+## General Coding
 * [modulus](./modulus)
 * [for loops](./for)
 * [while loops](./while)
 * [indexing](./indexing)
-
-## Ruby on rails
-* [collection Classes](./collectionClasses)
-* [Compositional](./compositional)
-* [collection protocols](./collectionProtocols)
-
 
 ## My Ruby Patterns
 * [Coding Patterns](./codingPatterns1)
@@ -29,3 +23,9 @@
 * [IPv6](./IPv6)
 * [DNS look up](./DNSLookUp)
 * [Cisco Commands](./ciscoCommands)
+
+
+## Ruby on rails
+* [collection Classes](./collectionClasses)
+* [Compositional](./compositional)
+* [collection protocols](./collectionProtocols)
