@@ -7,18 +7,17 @@
 * [indexing](./indexing)
 
 ## Ruby on rails
-* [Coding Patterns](./codingPatterns)
-* [Design Patterns](./designPatterns)
 * [collection Classes](./collectionClasses)
 * [Compositional](./compositional)
 * [collection protocols](./collectionProtocols)
-* [Unix Command Line Patterns](./unixCommands) <br>
+
 
 ## My Ruby Patterns
 * [Coding Patterns](./codingPatterns1)
 * [Design Patterns](./designPatterns1)
-
-
+* [Unix Command Line Patterns](./unixCommands) <br>
+* [Coding Patterns pt2](./codingPatterns)
+* [Design Patterns pt2](./designPatterns)
 
 
 ## Patterns
